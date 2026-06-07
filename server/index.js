@@ -11,7 +11,10 @@ connectDB();
 const app = express();
 
 app.use(cors({
-  origin: "https://evento-eosin-xi.vercel.app",
+  origin: [
+    "https://evento-eosin-xi.vercel.app",
+    "https://evento-i0mh1kyrb-harsh-singh-s-projects3.vercel.app"
+  ],
   credentials: true
 }))
 app.use(express.json());
